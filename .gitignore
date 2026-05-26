@@ -1,0 +1,4 @@
+.llmwiki/
+*.db
+*.db-wal
+*.db-shm
